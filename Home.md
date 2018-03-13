@@ -1,11 +1,13 @@
 Welcome to the apple-sauce-in-a-bucket wiki!
 
-Check out the [BSides Columbus Talk](http://www.irongeek.com/i.php?page=videos/bsidescolumbus2018/e01-pass-the-apple-sauce-mac-os-x-security-automation-for-windows-focused-blue-teams-brian-satira) thanks to Iron Geek.
+The purpose of this project is to provide lightweight scripts to help blue teams secure macOS systems.  This project is intended for teams defending predominately Windows environments on an enterprise scale.  The focus is to provide basic hardening and improve visibility for detection and IR on macOS endpoints, in a way that is easily deployed across a managed network.
 
-* Please be patient. Testing the new v0.1 script. Will be up soon. 
-* Pushing iCloud, keychain, and PF firewall configs to v0.2, want to get something out asap. 
-* Ansible playbooks for running this hardening script along with OSQuery install via brew will be next. 
-* Thank you for your patience, and please consider contributing.
-* Message me on Twitter @r3doubt if you want to help.
+For more information, please check out the [BSides Columbus Talk](http://www.irongeek.com/i.php?page=videos/bsidescolumbus2018/e01-pass-the-apple-sauce-mac-os-x-security-automation-for-windows-focused-blue-teams-brian-satira) (thanks to Iron Geek and BSides Columbus)
+
+* Please be patient. Testing the new v0.1 script. 
+* Pushing iCloud, keychain, and PF firewall configs to v0.1.1, want to get something out asap. 
+* Ansible playbooks for running this hardening script along with OSQuery install via brew coming later. 
+* Thank you for your patience, and please consider contributing code or beta testing.
+* Message me on Twitter @r3doubt or email info@r3doubt.com if you want to help.
 
 
