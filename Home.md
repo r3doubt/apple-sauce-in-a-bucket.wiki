@@ -11,4 +11,4 @@ For more information, please check out the [BSides Columbus Talk](http://www.iro
 * Thank you for your patience, and please consider contributing code or beta testing.
 * Message me on Twitter @r3doubt or email info@r3doubt.com if you want to help.
 
-
+[Other Resources](https://github.com/r3doubt/apple-sauce-in-a-bucket/wiki/Other-Resources)
