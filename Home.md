@@ -10,4 +10,4 @@ For more information, please check out the [BSides Columbus Talk](http://www.iro
 * OSQuery query pack for generic detection to supplement the Facebook supplied macOS QP in the works.
 * Thank you for your patience, and please consider contributing code or beta testing.
 * Message me on Twitter @r3doubt or email info@r3doubt.com if you want to help.
-* [Other resources which you can use, but which are not up to date, and which I am trying to review and update for future releases](https://github.com/r3doubt/apple-sauce-in-a-bucket/wiki/Other-Resources)
+* [Other resources](https://github.com/r3doubt/apple-sauce-in-a-bucket/wiki/Other-Resources)which you can use, but which are not up to date, and which I am trying to review and update for future releases
