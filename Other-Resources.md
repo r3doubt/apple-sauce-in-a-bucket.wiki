@@ -11,3 +11,6 @@ Jonathan Levin's [appendix](http://newosxbook.com/files/moxii3/AppendixA.pdf) on
 NSA's [pdf](http://www.nsa.gov/ia/_files/factsheets/macosx_10_6_hardeningtips.pdf) for hardening Snow Leopard <br />
 Dr. Duh's [macOS Security and Privacy Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) <br />
 Apple's [guide](http://images.apple.com/support/security/guides/docs/SnowLeopard_Security_Config_v10.6.pdf)for Snow Leopard
+
+### Still more resources for macOS security that I like
+[Xorrior's Blog](https://www.xorrior.com/emond-persistence/)<br />
