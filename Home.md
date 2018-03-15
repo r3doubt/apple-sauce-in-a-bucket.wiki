@@ -13,4 +13,4 @@ For more information, please check out the [BSides Columbus Talk](http://www.iro
 * Message me on Twitter @r3doubt or email info@r3doubt.com if you want to help.
 * [Other resources](https://github.com/r3doubt/apple-sauce-in-a-bucket/wiki/Other-Resources) which you can use, but which are not up to date, and which I am trying to review and update for future releases
 
-Bottomline, right now I'm trying to do a mashup of the excellent NIST 10.10 and GCHQ 10.12 scripts, and validate for 10.13.  
+
