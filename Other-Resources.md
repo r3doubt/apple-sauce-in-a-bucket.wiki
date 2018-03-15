@@ -1,9 +1,9 @@
-# Top references I have leveraged and I am trying to update and validate with testing for 10.13
+### # Top references I have leveraged and I am trying to update and validate with testing for 10.13
 [NIST scripts for 10.10 Yosemite (may still work, still going through it)](https://github.com/usnistgov/applesec)<br />
 The accompanying[guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-179.pdf)<br />
 The [GCHQ Sierra Guide](https://www.ncsc.gov.uk/guidance/eud-security-guidance-macos-1012-0) (bash script link on this page) also recommend the 10.13 for changes <br />
 
-# Other good resources for baseline checklists and code, but which are a bit out of date
+### # Other good resources for baseline checklists and code, but which are a bit out of date
 
 Patrick Wardle's [Lockdown](https://objective-see.com/products/lockdown.htm) for El Capitan (GUI)<br />
 _Check out his other tools too_ <br />
