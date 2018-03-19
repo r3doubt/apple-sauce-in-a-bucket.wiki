@@ -4,8 +4,8 @@ The purpose of this project is to provide lightweight scripts to help blue teams
 
 For more information, please check out the [BSides Columbus Talk](http://www.irongeek.com/i.php?page=videos/bsidescolumbus2018/e01-pass-the-apple-sauce-mac-os-x-security-automation-for-windows-focused-blue-teams-brian-satira) (thanks to Iron Geek and BSides Columbus)
 
-* Please be patient. Testing the new v0.1 script. 
-* Bottomline, right now I'm trying to do a mashup of the excellent NIST 10.10 and GCHQ 10.12 scripts, and validate for 10.13.
+* Testing the new v0.1 script. Please try it out and give feedback.
+* Trying to do a mashup of the excellent NIST 10.10 and GCHQ 10.12 scripts, and validate for 10.13.
 * Pushing iCloud, keychain, and PF firewall configs to v0.1.1, want to get something out asap. 
 * Ansible playbooks for running this hardening script along with OSQuery install via brew coming later.
 * OSQuery query pack for generic detection to supplement the Facebook supplied macOS QP in the works.
