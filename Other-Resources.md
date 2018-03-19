@@ -14,3 +14,4 @@ Apple's [guide](http://images.apple.com/support/security/guides/docs/SnowLeopard
 
 ### Still more resources for macOS security that I like
 [Xorrior's Blog](https://www.xorrior.com/emond-persistence/)<br />
+[Eclectic Light Blog](https://eclecticlight.co/)
